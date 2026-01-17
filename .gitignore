@@ -1,0 +1,16 @@
+# Python virtual environment (root-level venv)
+.venv/
+src/data
+src/eda/analysis_test.py
+src/eda/eda_utils.py
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE
+.vscode/
+
+# OS
+.DS_Store

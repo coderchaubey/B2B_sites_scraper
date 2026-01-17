@@ -1,0 +1,7 @@
+requests
+matplotlib
+pyarrow
+pandas
+httpx
+beautifulsoup4
+lxml
