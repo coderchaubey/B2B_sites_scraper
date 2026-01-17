@@ -33,15 +33,15 @@ Since IndiaMART APIs are undocumented, both sources are treated as independent i
 
 ## Project Structure
 
-scraper/        # Fetching and parsing logic (HTML + API)
-pipeline/       # Data cleaning and normalization
-analysis/       # EDA, visualizations, and insights
-data/raw/       # Raw scraped CSV files
-data/cleaned/   # Cleaned Parquet datasets
-data/raw_html/  # Cached HTML responses
-data/raw_json/  # Cached API responses
-main.py         # Pipeline entry point
----
+scraper/        ->  Fetching and parsing logic (HTML + API)
+pipeline/       -> Data cleaning and normalization
+analysis/       -> EDA, visualizations, and insights
+data/raw/       -> Raw scraped CSV files
+data/cleaned/   -> Cleaned Parquet datasets
+data/raw_html/  -> Cached HTML responses
+data/raw_json/  -> Cached API responses
+main.py         -> Pipeline entry point
+
 
 
 ## How It Works
@@ -149,7 +149,7 @@ The EDA module (analysis.py) generates insights across multiple cities using the
 
 - Example:
 
-```python src/eda/analysis.py phones --focus iphone```
+```python -m src.eda.analysis phones --focus iphone```
 
 ## Price vs Rating Hypothesis
 
@@ -166,16 +166,16 @@ A supplier-level comparison evaluates whether higher-priced suppliers tend to ha
 
 - Modify city list as needed
 
-- Parse using JSON: ```scrape_search_term_JSON()``` inside of src/main.py
+- Parse using JSON: ```python3 -m src.main phones AC fridge --fetcher json```
 
-- Parse using HTML: ```scrape_search_term_HTML()``` inside of src/main.py
+- Parse using HTML: ```python3 -m src.main phones --fetcher html```
 
 **Install dependencies:**
 ```pip install -r requirements.txt```
 
 ## Scrape products:
 
-```python3 src/main.py phones AC fridge```
+```python3 -m src.main phones AC fridge --fetcher html```
 
 - Creates:
 
@@ -184,9 +184,9 @@ data/raw/products_<search_term>_<city_name>.csv
 data/cleaned/<search_term>_<city_name>.parquet
 
 ## Run EDA:
-```python3 src/eda/analysis.py phones```
+```python3 -m src.eda.analysis AC```
 ## Focused mode:
-```python3 src/eda/analysis.py phones --focus samsung```
+```python3 -m src.eda.analysis phones --focus samsung```
 
 ## Extending the Pipeline
 
