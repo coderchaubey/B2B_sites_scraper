@@ -158,11 +158,15 @@ A supplier-level comparison evaluates whether higher-priced suppliers tend to ha
 - correlation metrics.
 
 ## Quick Start
-- Configuration:
+- **Configuration:**
 
-- Edit src/config.py
+- Create a VENV using ```python -m venv .venv```
+  
+- Activate it using ```.\.venv\Scripts\Activate.ps1```
+  
+- Go to src/config.py
 
-- Set USE_CACHE = True/False
+- Set USE_CACHE = True/False (You can toggle according to the need for caching)
 
 - Modify city list as needed
 
